@@ -2,7 +2,7 @@
 
 A browser-based circuit simulator for first-semester electronics: DC, AC (phasor), time-domain scope, op-amps, diodes, BJTs and MOSFETs, with a library of example circuits.
 
-**Live demo:** https://YOUR-USERNAME.github.io/REPO-NAME/
+**Live demo:** https://AbdurRahman020.github.io/circuit-simulator/
 
 ## Use
 Open the live demo, or download `index.html` and open it in any browser. No install needed.
